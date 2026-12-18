@@ -1,0 +1,4 @@
+# Prototype only (Windows CI with conda): the rules of this branch, listed
+# before 20-default.list so that rosdep uses them first
+yaml https://raw.githubusercontent.com/knmcguire/rosdistro/add-conda-ci/rosdep/base.yaml
+yaml https://raw.githubusercontent.com/knmcguire/rosdistro/add-conda-ci/rosdep/python.yaml
