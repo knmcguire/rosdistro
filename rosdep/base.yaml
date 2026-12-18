@@ -360,6 +360,7 @@ beep:
   ubuntu: [beep]
 benchmark:
   arch: [benchmark]
+  conda: [benchmark]
   debian:
     '*': [libbenchmark-dev]
     stretch: null
@@ -692,6 +693,7 @@ cli11:
 cmake:
   alpine: [cmake]
   arch: [cmake]
+  conda: [cmake]
   debian: [cmake]
   fedora: [cmake]
   freebsd: [cmake]
@@ -807,6 +809,7 @@ cppad:
 cppcheck:
   alpine: [cppcheck]
   arch: [cppcheck]
+  conda: [cppcheck]
   debian: [cppcheck]
   fedora: [cppcheck]
   freebsd: [cppcheck]
@@ -1613,6 +1616,7 @@ gimp:
 git:
   alpine: [git]
   arch: [git]
+  conda: [git]
   debian: [git]
   fedora: [git]
   freebsd: [git]
@@ -2956,6 +2960,7 @@ libasound2-dev:
 libatomic:
   alpine: [libatomic]
   arch: [gcc-libs]
+  conda: []
   debian: [libatomic1]
   fedora: [libatomic]
   gentoo: [sys-devel/gcc]
@@ -4538,6 +4543,7 @@ libglw1-mesa:
 libgmock-dev:
   alpine: [gmock]
   arch: [gtest]
+  conda: [gmock]
   debian: [libgmock-dev]
   fedora: [gmock-devel]
   freebsd: [googlemock]
@@ -4713,6 +4719,7 @@ libgstrtspserver-1.0-dev:
 libgtest-dev:
   alpine: [gtest-dev]
   arch: [gtest]
+  conda: [gtest]
   debian: [libgtest-dev]
   fedora: [gtest-devel]
   gentoo: [dev-cpp/gtest]
@@ -8240,6 +8247,7 @@ libxml2:
 libxml2-utils:
   alpine: [libxml2-utils]
   arch: [libxml2]
+  conda: [libxml2]
   debian: [libxml2-utils]
   fedora: [libxml2]
   freebsd: [libxml2]
@@ -11190,6 +11198,7 @@ unclutter:
 uncrustify:
   alpine: [uncrustify]
   arch: [uncrustify]
+  conda: [uncrustify]
   debian: [uncrustify]
   fedora: [uncrustify]
   freebsd: [uncrustify]
